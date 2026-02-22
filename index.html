@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <div class="content-container">
+        
+        <div class="page active" id="page1">
+            <h1>A Little Space For You from Kanha</h1>
+            <p>I wanted to create something special, just to remind you of how amazing you are.</p>
+            <button class="next-btn" onclick="nextPage()">Start <ion-icon name="arrow-forward-outline"></ion-icon></button>
+        </div>
+
+        <div class="page" id="page2">
+            <h1>Those Eyes</h1>
+            <p>There is so much depth and beauty in the way you look at the world.</p>
+            <div class="pic-container cinematic">
+                <img src="eyes.jpg" alt="Beautiful Eyes">
+                <div class="overlay"></div>
+            </div>
+            <button class="next-btn" onclick="nextPage()">Next <ion-icon name="arrow-forward-outline"></ion-icon></button>
+        </div>
+
+        <div class="page" id="page3">
+            <h1>That Smile</h1>
+            <p>Your smile genuinely has the power to brighten up my darkest days.</p>
+            <div class="pic-container cinematic">
+                <img src="smile.jpg" alt="Radiant Smile">
+                <div class="overlay"></div>
+            </div>
+            <button class="next-btn" onclick="nextPage()">Next <ion-icon name="arrow-forward-outline"></ion-icon></button>
+        </div>
+
+        <div class="page" id="page4">
+            <h1>Unmatched Style</h1>
+            <p>You carry yourself with such effortless grace and confidence. Truly one of a kind.</p>
+            <div class="pic-container cinematic">
+                <img src="style.jpg" alt="Amazing Style">
+                <div class="overlay"></div>
+            </div>
+            <button class="next-btn" onclick="nextPage()">Next <ion-icon name="arrow-forward-outline"></ion-icon></button>
+        </div>
+
+        <div class="page" id="page5">
+            <h1>Always Cheering You On</h1>
+            <p>No matter where life takes us, or how heavy things get, I want you to know you have a light inside you that never fades.</p>
+            <button class="next-btn" onclick="nextPage()">One Last Thing <ion-icon name="heart-outline"></ion-icon></button>
+        </div>
+
+        <div class="page" id="page6">
+            <h1>For You, Always</h1>
+            <p>Whenever you need a friend, a listener, or just a reason to smile...</p>
+            <button class="magic-btn" onclick="triggerMagic()">I'm always with you,Your Friend Kanha❤️</button>
+        </div>
+    </div>
+
+    <div class="progress-dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
